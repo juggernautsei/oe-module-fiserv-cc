@@ -1,0 +1,38 @@
+{
+    "name": "juggernautsei/oe-module-fiserv-cc",
+    "description": "OpenEMR Fiserv/Clover credit card processing module",
+    "type": "openemr-module",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Sherwin Gaddis",
+            "email": "sherwingaddis@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "keywords": [
+        "openemr",
+        "openemr-module",
+        "fiserv",
+        "clover",
+        "payments",
+        "credit-card"
+    ],
+    "homepage": "https://github.com/juggernautsei/oe-module-fiserv-cc",
+    "support": {
+        "issues": "https://github.com/juggernautsei/oe-module-fiserv-cc/issues",
+        "source": "https://github.com/juggernautsei/oe-module-fiserv-cc"
+    },
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "OpenEMR\\Modules\\Fiserv\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "conflict": {
+        "openemr/openemr": "<7.0.1"
+    }
+}
